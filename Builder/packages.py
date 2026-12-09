@@ -96,12 +96,9 @@ DEV_PACKAGES = [
     "keepassxc",  # Защищенный менеджер паролей
     "audacity",  # Работа со звуком
     "gufw",  # TODO: Deprecated
-    # "python-pywal",  # TODO: Deprecated
     "bleachbit",  # Софт для шрединга файлов и безопасной очистки системы
     "veracrypt",  # Создание криптоконтейнеров
     "homebank",  # Отслеживание финансов
-    # "touche",  # TODO: Deprecated
-    # "dconf-editor",  TODO: Deprecated
     "neovim",  # Консольный редактор кода
     "obs-studio",  # Запись видео и управление трансляциями
     "telegram-desktop",  # Мессенджер

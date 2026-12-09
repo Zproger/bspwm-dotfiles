@@ -5,13 +5,8 @@ from creators.builder import SystemConfiguration
 class UserInterface:
     @staticmethod
     def start():
-        UserInterface.welcome_banner()
         install_params = UserInterface.get_params()
         SystemConfiguration.start(*install_params)
-
-    @staticmethod
-    def welcome_banner():
-        os.system("sh Builder/assets/startup.sh")        
 
     @staticmethod
     def is_verify_response(text) -> bool:
